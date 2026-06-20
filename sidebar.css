@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI',sans-serif;
+}
+
+body{
+    display: flex;
+    min-height: 100vh;
+    background: #07152f;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.sidebar{
+    position: fixed;
+    left: 20px;
+    top: 20px;
+    width: 70px;
+    height: calc(100vh - 40px);
+    background: #0d1d42;
+    border-radius: 25px;
+    padding: 20px 10px;
+    transition: .4s;
+    overflow: hidden;
+}
+
+.sidebar:hover{
+    width: 260px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    padding-left: 10px;
+}
+
+.logo i{
+    font-size: 2rem;
+    color: #3b82f6;
+    min-width: 40px;
+}
+
+.logo span{
+    font-size: 1.5rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.sidebar ul{
+    list-style: none;
+}
+
+.sidebar ul li{
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+.sidebar ul li a:hover{
+    background: #3b82f6;
+}
+
+.sidebar ul li a i{
+    font-size: 1.2rem;
+    min-width: 30px;
+    text-align: center;
+}
+
+.sidebar ul li a span{
+    white-space: nowrap;
+}
+
+.content{
+    margin-left: 120px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.content h1{
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+.content p{
+    font-size: 1.2rem;
+    color: #9cb0d8;
+}
+
+@media(max-width:768px){
+    .sidebar{
+        width: 70px;
+        left: 10px;
+        top: 10px;
+        height: calc(100vh - 20px);
+    }
+
+    .sidebar:hover{width: 220px;}
+
+    .content{
+        margin-left: 90px;
+    }
+
+    .content h1{
+        font-size: 2rem;
+    }
+}
